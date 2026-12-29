@@ -22,8 +22,8 @@ cd c-sharp-project-431
 
 ## Использование
 
-<![EvenWin](image.png)>
-![EvenLose](image-1.png)
+<![EvenWin]Выигрыш в игре Even(image.png)>
+![EvenLose]Проигрыш в игре Even(image-1.png)
 
 ---
 
