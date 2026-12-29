@@ -21,10 +21,8 @@ cd c-sharp-project-431
 ```
 
 ## Использование
-
-<![EvenWin]Выигрыш в игре Even(image.png)>
-![EvenLose]Проигрыш в игре Even(image-1.png)
-
+![EvenLose](image-2.png)
+![alt text](image-3.png)
 ---
 
 <details>
