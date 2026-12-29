@@ -22,7 +22,8 @@ cd c-sharp-project-431
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+<![EvenWin](image.png)>
+![EvenLose](image-1.png)
 
 ---
 
